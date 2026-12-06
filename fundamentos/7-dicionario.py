@@ -10,6 +10,6 @@ print(filmException['genre'])
 print(filmException.keys())
 print(filmException.values())
 
-filmException[diretor] = 'Ruan'
+
 
 filmException.update({'name: Avatar 2'})

@@ -1,6 +1,6 @@
-#nome = input("Digite o nome do filme:\n")
-#ano = int(input('Digite o ano do filme;\n'))
-#nota = float(input('Digite a nota:\n'))
+nome = input("Digite o nome do filme:\n")
+ano = int(input('Digite o ano do filme;\n'))
+nota = float(input('Digite a nota:\n'))
 
 if nota > 5 and ano > 2015:
     print(f'{nome} bão dms!')
