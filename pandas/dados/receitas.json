@@ -1,0 +1,92 @@
+{
+    "Receitas": [
+        {
+            "titulo": "Bolo de Chocolate",
+            "ingredientes": [
+                {
+                    "ingredientes": "chocolate",
+                    "quantidade": "200g"
+                },
+                {
+                    "ingredientes": "farinha",
+                    "quantidade": "300g"
+                },
+                {
+                    "ingredientes": "a\u00e7\u00facar",
+                    "quantidade": "200g"
+                },
+                {
+                    "ingredientes": "ovos",
+                    "quantidade": "3 unidades"
+                }
+            ],
+            "modo_preparo": "Misture os ingredientes e asse por 30 minutos."
+        },
+        {
+            "titulo": "Macarr\u00e3o \u00e0 Bolonhesa",
+            "ingredientes": [
+                {
+                    "ingredientes": "macarr\u00e3o",
+                    "quantidade": "500g"
+                },
+                {
+                    "ingredientes": "carne mo\u00edda",
+                    "quantidade": "300g"
+                },
+                {
+                    "ingredientes": "molho de tomate",
+                    "quantidade": "200ml"
+                },
+                {
+                    "ingredientes": "cebola",
+                    "quantidade": "1 unidade"
+                }
+            ],
+            "modo_preparo": "Cozinhe o macarr\u00e3o e prepare o molho com a carne e os outros ingredientes."
+        },
+        {
+            "titulo": "Salada de Frutas",
+            "ingredientes": [
+                {
+                    "ingredientes": "ma\u00e7\u00e3",
+                    "quantidade": "2 unidades"
+                },
+                {
+                    "ingredientes": "banana",
+                    "quantidade": "2 unidades"
+                },
+                {
+                    "ingredientes": "laranja",
+                    "quantidade": "1 unidade"
+                },
+                {
+                    "ingredientes": "uva",
+                    "quantidade": "100g"
+                }
+            ],
+            "modo_preparo": "Corte as frutas em peda\u00e7os e misture em uma tigela."
+        },
+        {
+            "titulo": "Sorvete de Morango",
+            "ingredientes": [
+                {
+                    "ingredientes": "morango",
+                    "quantidade": "500g"
+                },
+                {
+                    "ingredientes": "leite",
+                    "quantidade": "200ml"
+                },
+                {
+                    "ingredientes": "a\u00e7\u00facar",
+                    "quantidade": "100g"
+                },
+                {
+                    "ingredientes": "creme de leite",
+                    "quantidade": "100ml"
+                }
+            ],
+            "modo_preparo": "Bata todos os ingredientes at\u00e9 obter uma mistura homog\u00eanea e congele por 2 horas."
+        }
+    ]
+}
