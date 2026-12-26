@@ -1,5 +1,5 @@
 import plotly.express as px
-from utils import df_rec_estado, df_rec_mensal, df_categoria_produto
+from utils import df_rec_estado, df_rec_mensal, df_categoria_produto, df_vendedores
 
 grafico_map_estado = px.scatter_geo(
     df_rec_estado,
@@ -38,3 +38,12 @@ grafico_rec_categoria = px.bar(
     text_auto= True,
     title ='Top 7'
 )
+
+grafico_vendedores = px.bar(
+    df_vendedores[['sum']].sort_values('sum', ascending=False).head(7),
+    x = 'sum',
+    y = df_vendedores[['sum']].sort_values('sum', ascending=False).head(7).index,
+    text_auto = True,
+    title= 'Top 7'
+)
+

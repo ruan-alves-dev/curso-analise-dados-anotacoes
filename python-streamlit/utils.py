@@ -25,3 +25,5 @@ df_rec_mensal['Mes'] = df_rec_mensal['Data da Compra'].dt.month_name()
 #print(df_rec_mensal)
 
 df_categoria_produto = df.groupby('Categoria do Produto')[['Preço']].sum().sort_values('Preço', ascending=False)
+
+df_vendedores = pd.DataFrame(df.groupby('Vendedor')['Preço'].agg(['sum', 'count']))
